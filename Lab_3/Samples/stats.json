@@ -1,0 +1,15 @@
+{
+  "SEED": null,
+  "TOTAL": 17,
+  "REJECTED": 5,
+  "ELECTRIC": 4,
+  "GAS": 8,
+  "PEOPLE": 7,
+  "ROBOTS": 5,
+  "DINING": 5,
+  "NOT_DINING": 7,
+  "DINING_BY": {"PEOPLE": 3, "ROBOTS": 2},
+  "CONSUMPTION": {"ELECTRIC": 90, "GAS": 116},
+  "SERVED": 12,
+  "UNSERVED": 0
+}
